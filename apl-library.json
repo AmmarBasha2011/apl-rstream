@@ -1,0 +1,20 @@
+{
+  "name": "rstream",
+  "package": "rstream",
+  "version": "1.0.0",
+  "title": "مكتبة rstream — مكتبة rstream للغة APL للغة APL",
+  "description": "مكتبة rstream للغة APL. كلمات عربية للغة APL تلف حزمة rstream.",
+  "entry": "rstream_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rstream"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rstream"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rstream"
+}
